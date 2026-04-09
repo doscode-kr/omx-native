@@ -11,3 +11,8 @@ Design constraints:
 - no `tmux` runtime
 - state written to `.codex-native/`
 - downstream projects can add overlays without forking the core workflow
+
+Routing contract:
+- role routing lives in `docs/prompt-skill-contract.md`
+- skills choose when to call prompts
+- prompts define how the selected role reasons and reports

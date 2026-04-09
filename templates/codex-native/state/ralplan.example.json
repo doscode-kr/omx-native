@@ -1,0 +1,11 @@
+{
+  "task": "example-task",
+  "status": "in_review",
+  "iteration": 1,
+  "max_iterations": 5,
+  "current_phase": "architect",
+  "draft_plan_path": ".codex-native/plans/example-task.draft.md",
+  "latest_architect_review": null,
+  "latest_critic_review": null,
+  "updated_at": "2026-04-09T11:41:00Z"
+}

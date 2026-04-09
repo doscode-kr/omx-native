@@ -72,6 +72,9 @@ Machine-readable run state for iterative workflows.
 
 Suggested files:
 - `ralph-{slug}.json`
+- `plan-{slug}.json`
+- `ralplan-{slug}.json`
+- `interview-{slug}.json`
 - `team/{run-id}/manifest.json`
 
 ## JSON State Guidance
@@ -88,3 +91,81 @@ Recommended fields:
 - `open_risks`
 
 Do not store large transcripts in JSON. Put long narrative artifacts in markdown and reference them by path.
+
+## Workflow-Specific State Recommendations
+
+### Planning
+
+Recommended fields:
+- `mode`
+- `status`
+- `context_path`
+- `draft_plan_path`
+- `approved_plan_path`
+- `next_action`
+
+### Consensus Planning
+
+Recommended fields:
+- `iteration`
+- `max_iterations`
+- `current_phase`
+- `latest_architect_review`
+- `latest_critic_review`
+
+### Interview
+
+Recommended fields:
+- `profile`
+- `current_round`
+- `current_focus`
+- `ambiguity`
+- `transcript_path`
+- `spec_path`
+- `next_question`
+
+### Ralph
+
+Recommended fields:
+- `lanes`
+- `verification_commands`
+- `last_verified_at`
+- `plan_path`
+- `context_path`
+
+### Team
+
+Recommended files:
+- `team/{run-id}/manifest.json`
+- `team/{run-id}/lanes/{lane-id}.json`
+- `team/{run-id}/reports/{lane-id}.md`
+- `team/{run-id}/events.log`
+
+Recommended manifest fields:
+- `run_id`
+- `task`
+- `status`
+- `current_phase`
+- `plan_path`
+- `context_path`
+- `lanes`
+- `completion_gate`
+
+Recommended lane fields:
+- `lane_id`
+- `role`
+- `purpose`
+- `status`
+- `ownership`
+- `deliverables`
+- `verification`
+- `depends_on`
+- `report_path`
+
+## Timestamp Convention
+
+Use UTC timestamps in filenames when possible:
+- `YYYYMMDDTHHMMSSZ`
+
+Example:
+- `.codex-native/context/auth-rollout-20260409T105000Z.md`

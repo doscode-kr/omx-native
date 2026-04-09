@@ -7,6 +7,10 @@ Principles:
 - prompts should assume file-based artifacts, not a custom runtime
 - each role should state its output contract and stop conditions
 
+Contract:
+- skill-to-prompt routing is defined in `docs/prompt-skill-contract.md`
+- critical review roles are not interchangeable: `architect`, `critic`, and `verifier` each have a different gate
+
 Catalog:
 - `planner.md`
 - `architect.md`

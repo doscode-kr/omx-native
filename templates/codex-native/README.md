@@ -11,3 +11,15 @@ Use this template as the initial `.codex-native/` layout in downstream repositor
 ├── specs/
 └── state/
 ```
+
+Bootstrap guidance:
+- copy the directory structure into the target repository
+- start from the `*.example.*` files in each directory
+- rename the example file using the canonical slug and timestamp convention
+- keep long-form narrative artifacts in markdown and small resumable state in JSON
+
+Recommended first files to create in a real project:
+- `context/{slug}-{timestamp}.md`
+- `plans/{slug}.draft.md`
+- `specs/{slug}.md`
+- `state/plan-{slug}.json`

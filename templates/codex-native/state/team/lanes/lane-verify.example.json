@@ -1,0 +1,31 @@
+{
+  "lane_id": "lane-verify",
+  "role": "qa-tester",
+  "purpose": "own regression and completion evidence",
+  "status": "pending",
+  "ownership": {
+    "paths": [],
+    "read_only_paths": [
+      "src/example/backend.ts",
+      "tests/example.test.ts"
+    ]
+  },
+  "deliverables": [
+    "verification report",
+    "captured logs"
+  ],
+  "verification": {
+    "commands": [
+      "pnpm test",
+      "pnpm build"
+    ],
+    "manual_checks": [
+      "confirm exported file shape matches acceptance criteria"
+    ]
+  },
+  "depends_on": [
+    "lane-01"
+  ],
+  "report_path": ".codex-native/state/team/example-task-20260409T111500Z/reports/lane-verify.md",
+  "updated_at": "2026-04-09T11:16:00Z"
+}

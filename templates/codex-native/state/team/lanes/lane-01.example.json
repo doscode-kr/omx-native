@@ -1,0 +1,26 @@
+{
+  "lane_id": "lane-01",
+  "role": "team-executor",
+  "purpose": "implement core backend changes",
+  "status": "pending",
+  "ownership": {
+    "paths": [
+      "src/example/backend.ts"
+    ],
+    "read_only_paths": [
+      "src/example/types.ts"
+    ]
+  },
+  "deliverables": [
+    "backend implementation"
+  ],
+  "verification": {
+    "commands": [
+      "pnpm test -- example"
+    ],
+    "manual_checks": []
+  },
+  "depends_on": [],
+  "report_path": ".codex-native/state/team/example-task-20260409T111500Z/reports/lane-01.md",
+  "updated_at": "2026-04-09T11:16:00Z"
+}

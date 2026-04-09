@@ -1,0 +1,26 @@
+{
+  "task": "example-task",
+  "status": "executing",
+  "current_phase": "verification",
+  "plan_path": ".codex-native/plans/example-task.md",
+  "context_path": ".codex-native/context/example-task-20260409T114000Z.md",
+  "lanes": [
+    {
+      "name": "implementation",
+      "owner": "executor",
+      "status": "complete"
+    },
+    {
+      "name": "verification",
+      "owner": "qa-tester",
+      "status": "running"
+    }
+  ],
+  "verification_commands": [
+    "pnpm test",
+    "pnpm build"
+  ],
+  "last_verified_at": null,
+  "open_risks": [],
+  "updated_at": "2026-04-09T11:43:00Z"
+}

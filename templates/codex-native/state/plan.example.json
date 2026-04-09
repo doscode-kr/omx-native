@@ -1,0 +1,11 @@
+{
+  "task": "example-task",
+  "mode": "direct",
+  "status": "drafting",
+  "current_phase": "planning",
+  "context_path": ".codex-native/context/example-task-20260409T114000Z.md",
+  "draft_plan_path": ".codex-native/plans/example-task.draft.md",
+  "approved_plan_path": null,
+  "next_action": "write acceptance criteria",
+  "updated_at": "2026-04-09T11:40:00Z"
+}

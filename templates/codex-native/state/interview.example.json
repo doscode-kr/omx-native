@@ -1,0 +1,18 @@
+{
+  "task": "example-task",
+  "profile": "standard",
+  "status": "questioning",
+  "current_round": 2,
+  "current_focus": "non_goals",
+  "ambiguity": {
+    "intent": 0.7,
+    "scope": 0.5,
+    "constraints": 0.6,
+    "success_criteria": 0.4
+  },
+  "context_path": ".codex-native/context/example-task-20260409T114000Z.md",
+  "transcript_path": ".codex-native/artifacts/interview-example-task-20260409T114000Z.md",
+  "spec_path": ".codex-native/specs/example-task.md",
+  "next_question": "What should remain explicitly out of scope?",
+  "updated_at": "2026-04-09T11:42:00Z"
+}

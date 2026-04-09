@@ -1,0 +1,24 @@
+{
+  "run_id": "example-task-20260409T111500Z",
+  "task": "implement approved example task with coordinated lanes",
+  "status": "running",
+  "current_phase": "lane_execution",
+  "plan_path": ".codex-native/plans/example-task.md",
+  "context_path": ".codex-native/context/example-task-20260409T110000Z.md",
+  "leader_role": "team-orchestrator",
+  "worker_role": "team-executor",
+  "lanes": [
+    "lane-01",
+    "lane-verify"
+  ],
+  "completion_gate": {
+    "all_lanes_terminal": true,
+    "verification_lane_required": true,
+    "required_verdict": "PASS"
+  },
+  "verification_commands": [
+    "pnpm test",
+    "pnpm build"
+  ],
+  "updated_at": "2026-04-09T11:15:00Z"
+}
