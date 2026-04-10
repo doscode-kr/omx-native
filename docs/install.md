@@ -44,7 +44,19 @@ This is the safer path for immediate use in another project.
 
 1. copy `templates/codex-native/` into the target repository as `.codex-native/`
 2. add project-specific rules to the target project's `AGENTS.md`
-3. use this repository as the source of truth for prompts, skills, and state contracts
+3. use this repository as the source of truth for prompts, skills, alias policy, and state contracts
+
+If you want Codex to perform the bootstrap for you, point it at [`onboarding.md`](../onboarding.md) from this repository.
+
+Public aliases available now:
+
+- `plan` -> `plan-native`
+- `ralplan` -> `ralplan-native`
+- `deep-interview` -> `deep-interview-native`
+- `ralph` -> `ralph-native`
+- `team` -> `team-native` (experimental)
+
+Do not advertise `deepsearch` yet. It is intentionally not part of the public alias surface.
 
 ## Current Safety Level
 
@@ -57,3 +69,4 @@ This is the safer path for immediate use in another project.
 - confirm the GitHub URLs in `.codex-plugin/plugin.json` match the final published repository
 - validate the target project's workflow against `docs/prompt-skill-contract.md`
 - decide whether the project should use `ralph-native` only or allow `team-native`
+- keep `docs/alias-policy.md` synchronized with any new skill additions

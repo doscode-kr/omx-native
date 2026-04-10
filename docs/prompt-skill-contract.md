@@ -38,6 +38,20 @@ Skills own workflow. Prompts own role behavior.
 | `ralph-native` | `executor` | `qa-tester`, `verifier`, `architect` | `verifier` or `architect` before completion |
 | `team-native` | `team-orchestrator` | `team-executor`, `qa-tester`, `verifier`, `architect` | `verifier` or `architect` before completion |
 
+## Public Alias Surface
+
+Use these names when speaking to users or writing onboarding docs:
+
+| Public Alias | Canonical Skill |
+| --- | --- |
+| `plan` | `plan-native` |
+| `ralplan` | `ralplan-native` |
+| `deep-interview` | `deep-interview-native` |
+| `ralph` | `ralph-native` |
+| `team` | `team-native` |
+
+The alias surface is intentionally limited to skills that exist now. `team` should still be presented as experimental. Do not add `deepsearch`, `trace`, or `ultraqa` to the public alias list until those skills are implemented.
+
 ## Role Invocation Rules
 
 ### `deep-interview-native`

@@ -108,6 +108,15 @@ Use this minimum markdown shape:
 
 If repository evidence exists, add a `## Relevant Files` section with concrete paths.
 
+## Approval Checklist
+
+Do not approve a plan unless all of the following are true:
+- acceptance criteria are concrete and testable
+- implementation steps are specific enough to start execution
+- verification steps map to the acceptance criteria
+- major risks have explicit mitigations
+- the recommended execution mode is named
+
 ## Handoff Contract
 
 When the plan is approved, the handoff message must include:

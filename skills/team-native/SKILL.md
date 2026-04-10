@@ -72,6 +72,27 @@ Completion requires all of the following:
 - final verifier verdict is `PASS`
 - unresolved blockers are empty or explicitly accepted
 
+## Recommended Decompositions
+
+Prefer one of these default lane layouts:
+
+### Two-lane
+
+- `lane-01`: implementation
+- `lane-verify`: verification
+
+Use this when the task is mostly one code path plus explicit regression checking.
+
+### Three-lane
+
+- `lane-01`: backend or core implementation
+- `lane-02`: frontend, docs, or integration slice
+- `lane-verify`: verification
+
+Use this when the task has one clear secondary slice that does not overlap write ownership.
+
+If you cannot explain the lane split in one sentence per lane, return to `ralplan-native` or fall back to `ralph-native`.
+
 ## Resume Rules
 
 - if `manifest.json` exists, resume from `current_phase`

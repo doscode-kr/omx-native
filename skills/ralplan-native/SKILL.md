@@ -94,6 +94,15 @@ The final approved plan must explicitly state:
 - whether `ralph-native` or `team-native` is the recommended execution path
 - what evidence proves completion
 
+## Approval Checklist
+
+Do not approve a consensus plan unless all of the following are true:
+- architect and critic review artifacts both exist
+- the chosen option is justified against at least one alternative
+- verification ownership is explicit
+- the execution path is explicit
+- the handoff packet is complete enough for execution to start without reopening planning
+
 ## Handoff Rule
 
 - if the work is mostly single-owner with strong verification, hand off to `ralph-native`

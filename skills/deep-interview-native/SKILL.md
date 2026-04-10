@@ -60,6 +60,23 @@ Do not use `architect`, `critic`, or `executor` during normal interview rounds.
 - keep scoring simple and visible: intent, scope, constraints, success criteria
 - stop when the spec is actionable, not when every question is exhausted
 
+## Profiles
+
+Use one of these default profiles unless the user explicitly asks otherwise:
+
+| Profile | Max Rounds | Stop Threshold |
+| --- | --- | --- |
+| `--quick` | 4 | all required sections are explicit and no critical open risk blocks planning |
+| `--standard` | 8 | all required sections are explicit and remaining risk is acceptable for planning |
+| `--deep` | 12 | all required sections are explicit and ambiguity is low enough for high-risk planning |
+
+If no profile is specified, use `--standard`.
+
+Hard stop rule:
+- if the max round count is reached, crystallize the best current spec
+- mark unresolved risk explicitly
+- route to `plan-native` rather than continuing to question indefinitely
+
 ## Round Contract
 
 Each round must do all of the following:
@@ -93,6 +110,11 @@ The final spec should also include:
 - brownfield facts vs user-stated preferences
 - unresolved risks
 - recommended next workflow
+
+Minimum stop test:
+- the required sections are filled
+- the next workflow is unambiguous
+- no unresolved risk requires another interview round before planning
 
 ## Spec Shape
 

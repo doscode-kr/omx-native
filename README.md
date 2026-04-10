@@ -58,6 +58,8 @@ Deferred from MVP:
 - `ultraqa-native`
 - full parity for every upstream helper
 
+Public alias surface is documented in [`docs/alias-policy.md`](./docs/alias-policy.md).
+
 ## Porting Strategy
 
 - `prompts/` are re-authored to fit Codex-native agents and file state.
@@ -102,7 +104,17 @@ Two practical ways to use this in another project:
    - copy the relevant prompt/skill docs or keep this repository checked out nearby as the source of truth
 
 Installation details are documented in [`docs/install.md`](./docs/install.md).
+For AI-assisted bootstrap in another project, use [`onboarding.md`](./onboarding.md).
+
+Public-facing names are shorter aliases:
+- `plan`
+- `ralplan`
+- `deep-interview`
+- `ralph`
+- `team` (experimental)
 
 ## Upstream Notice
 
 This project is informed by `oh-my-codex` and intentionally preserves attribution in [`NOTICE.md`](./NOTICE.md). The goal is not feature parity. The goal is a smaller native workflow layer that works in plain Codex sessions.
+
+Upstream repository: `https://github.com/Yeachan-Heo/oh-my-codex`

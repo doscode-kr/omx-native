@@ -17,3 +17,12 @@ Routing contract:
 - role routing lives in `docs/prompt-skill-contract.md`
 - skills choose when to call prompts
 - prompts define how the selected role reasons and reports
+
+Public aliases:
+- `plan` -> `plan-native`
+- `ralplan` -> `ralplan-native`
+- `deep-interview` -> `deep-interview-native`
+- `ralph` -> `ralph-native`
+- `team` -> `team-native` (experimental)
+
+Do not advertise aliases for `deepsearch`, `trace`, or `ultraqa` yet.

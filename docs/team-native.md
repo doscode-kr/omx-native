@@ -271,11 +271,15 @@ Prefer one of these layouts:
 - `lane-01`: implementation
 - `lane-verify`: verification
 
+Use when one worker can own the production change and one verification lane can independently confirm it.
+
 ### Three-lane
 
 - `lane-01`: backend or core implementation
 - `lane-02`: frontend, docs, or secondary implementation
 - `lane-verify`: verification
+
+Use when the secondary slice has non-overlapping write ownership and does not depend on constant back-and-forth merge work.
 
 ### Four-lane
 

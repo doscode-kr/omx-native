@@ -14,7 +14,5 @@ Porting policy for `omx-native`:
 
 Upstream attribution summary:
 - Project: `oh-my-codex`
-- Local reference checkout used during porting: `E:\workspacce-win\opensource\oh-my-codex`
+- Public upstream repository: `https://github.com/Yeachan-Heo/oh-my-codex`
 - Upstream license signal observed in source metadata: `MIT`
-
-If this repository is published, replace the local checkout note above with the public upstream repository URL and preserve this notice.
