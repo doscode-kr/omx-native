@@ -36,7 +36,7 @@ Skills own workflow. Prompts own role behavior.
 | `plan-native` | `planner` | `analyst`, `critic` in review mode | `critic` only for `--review` |
 | `ralplan-native` | `planner` | `architect`, `critic` | both `architect` and `critic` |
 | `ralph-native` | `executor` | `qa-tester`, `verifier`, `architect` | `verifier` or `architect` before completion |
-| `team-native` future | `team-orchestrator` | `team-executor`, `qa-tester`, `verifier`, `architect` | `verifier` or `architect` before completion |
+| `team-native` | `team-orchestrator` | `team-executor`, `qa-tester`, `verifier`, `architect` | `verifier` or `architect` before completion |
 
 ## Role Invocation Rules
 
@@ -67,7 +67,7 @@ Skills own workflow. Prompts own role behavior.
 - `verifier` is the default independent completion gate
 - escalate the final gate to `architect` when the change is architectural, cross-cutting, or high-risk
 
-### `team-native` future
+### `team-native`
 
 - `team-orchestrator` owns lane decomposition and merge decisions
 - `team-executor` owns one bounded lane at a time

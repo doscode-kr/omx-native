@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This runbook turns the `team-native` spec into an operator checklist for future implementation.
+This runbook turns the `team-native` spec into an operator checklist for the current draft workflow.
 
 ## Start Checklist
 

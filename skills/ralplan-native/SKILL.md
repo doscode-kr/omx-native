@@ -97,7 +97,7 @@ The final approved plan must explicitly state:
 ## Handoff Rule
 
 - if the work is mostly single-owner with strong verification, hand off to `ralph-native`
-- if the work clearly decomposes into bounded parallel lanes, hand off to `team-native` design guidance
+- if the work clearly decomposes into bounded parallel lanes, hand off to `team-native`
 - do not implement inside the planning skill
 
 The handoff packet must include:

@@ -1,6 +1,6 @@
 # team-native Template
 
-This folder contains example files for a future `team-native` run.
+This folder contains example files for a draft `team-native` run.
 
 Expected runtime layout:
 

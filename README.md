@@ -1,6 +1,6 @@
-# omx-lite
+# omx-native
 
-`omx-lite` is a new repository that ports the useful workflow ideas of `oh-my-codex` into a Codex-native plugin pack.
+`omx-native` is a new repository that ports the useful workflow ideas of `oh-my-codex` into a Codex-native plugin pack.
 
 It keeps the good parts:
 - reusable prompts
@@ -49,11 +49,11 @@ Phase 1 of this repository focuses on:
 - `ralplan-native`
 - `deep-interview-native`
 - `ralph-native`
+- `team-native` skill draft
 - `.codex-native` state schema
-- `team-native` design only
 
 Deferred from MVP:
-- full `team-native` implementation
+- full `team-native` automation/runtime
 - `trace-native`
 - `ultraqa-native`
 - full parity for every upstream helper
@@ -89,6 +89,19 @@ Project-specific rules should stay outside the shared workflow pack.
 - shared rules live here
 - project-specific rules go in target-project `AGENTS.md`
 - example overlay lives in [`examples/project-overlay/overlay.md`](./examples/project-overlay/overlay.md)
+
+## Install And Try
+
+Two practical ways to use this in another project:
+
+1. Local plugin path
+   - place this repository under `~/plugins/omx-native`
+   - add a local plugin entry in `~/.agents/plugins/marketplace.json`
+2. Template-only bootstrap
+   - copy [`templates/codex-native`](./templates/codex-native) into the target repository as `.codex-native/`
+   - copy the relevant prompt/skill docs or keep this repository checked out nearby as the source of truth
+
+Installation details are documented in [`docs/install.md`](./docs/install.md).
 
 ## Upstream Notice
 

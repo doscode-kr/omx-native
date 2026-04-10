@@ -1,4 +1,4 @@
-# omx-lite Contributor Guide
+# omx-native Contributor Guide
 
 ## Intent
 

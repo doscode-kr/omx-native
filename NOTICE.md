@@ -7,7 +7,7 @@ Referenced source areas during the initial port:
 - `prompts/`
 - `README.md`
 
-Porting policy for `omx-lite`:
+Porting policy for `omx-native`:
 - prefer rewrite over verbatim reuse
 - preserve attribution when structure or materially similar wording is retained
 - redesign tmux/runtime-coupled behavior into Codex-native subagent and file-state workflows

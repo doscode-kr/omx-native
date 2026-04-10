@@ -133,12 +133,12 @@ If that packet is incomplete, stop and request `plan-native` refinement rather t
 - verification must be fresh
 - keep one lane focused on regression evidence when the task is non-trivial
 - if requirements remain ambiguous, stop and redirect to `deep-interview-native` or `plan-native`
-- if a team-style decomposition is clearly better, use the `team-native` design in `docs/team-native.md`
+- if a team-style decomposition is clearly better, hand off to `team-native`
 
 ## Re-entry Rules
 
 - if `ralph-{slug}.json` exists, resume from `current_phase`
 - if code changed outside the recorded plan since the last verification, refresh risks before continuing
 - if verification artifacts are stale or missing, rerun verification before claiming progress
-- if the work expanded into multiple overlapping lanes, stop and escalate to `team-native` design guidance instead of forcing Ralph to own team orchestration
+- if the work expanded into multiple overlapping lanes, stop and escalate to `team-native` instead of forcing Ralph to own team orchestration
 - follow the routing contract in `docs/prompt-skill-contract.md`

@@ -1,14 +1,14 @@
 {
-  "name": "omx-lite",
+  "name": "omx-native",
   "version": "0.1.0",
   "description": "Codex-native workflow and prompt pack inspired by oh-my-codex, rebuilt around file-based state.",
   "author": {
-    "name": "omx-lite contributors",
-    "email": "[TODO: maintainer-email]",
-    "url": "[TODO: maintainer-url]"
+    "name": "omx-native contributors",
+    "email": "contact@doscode.kr",
+    "url": "https://github.com/doscode-kr/omx-native"
   },
-  "homepage": "[TODO: homepage-url]",
-  "repository": "[TODO: repository-url]",
+  "homepage": "https://github.com/doscode-kr/omx-native",
+  "repository": "https://github.com/doscode-kr/omx-native",
   "license": "MIT",
   "keywords": [
     "codex",
@@ -19,18 +19,18 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "OMX Lite",
+    "displayName": "OMX Native",
     "shortDescription": "Codex-native planning and execution workflows without tmux.",
-    "longDescription": "A lightweight prompt, skill, and state-schema pack that ports the useful workflow ideas of oh-my-codex into a native Codex model using local files and subagents instead of tmux runtime orchestration.",
-    "developerName": "omx-lite contributors",
+    "longDescription": "A Codex-native prompt, skill, and state-schema pack that ports the useful workflow ideas of oh-my-codex into a native Codex model using local files and subagents instead of tmux runtime orchestration.",
+    "developerName": "omx-native contributors",
     "category": "Productivity",
     "capabilities": [
       "Interactive",
       "Write"
     ],
-    "websiteURL": "[TODO: website-url]",
-    "privacyPolicyURL": "[TODO: privacy-policy-url]",
-    "termsOfServiceURL": "[TODO: terms-of-service-url]",
+    "websiteURL": "https://github.com/doscode-kr/omx-native",
+    "privacyPolicyURL": "https://github.com/doscode-kr/omx-native/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/doscode-kr/omx-native/blob/main/TERMS.md",
     "defaultPrompt": [
       "Use plan-native to create an execution-ready plan.",
       "Use deep-interview-native to clarify a broad request.",

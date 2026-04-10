@@ -6,7 +6,7 @@ Reinterpret `team` as Codex-native orchestration built on `spawn_agent` and file
 
 ## Status
 
-This document is now the runnable spec for a future `team-native` skill. Until a skill exists, treat this document as the normative operating contract.
+This document is the normative operating contract for the draft `team-native` skill.
 
 ## Core Model
 
@@ -30,7 +30,7 @@ This document is now the runnable spec for a future `team-native` skill. Until a
 ├── reports/
 │   ├── lane-01.md
 │   ├── lane-02.md
-│   └── verify.md
+│   └── lane-verify.md
 └── events.log
 ```
 

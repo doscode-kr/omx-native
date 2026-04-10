@@ -5,6 +5,7 @@ Initial native skills:
 - `ralplan-native`
 - `deep-interview-native`
 - `ralph-native`
+- `team-native`
 
 Design constraints:
 - no custom MCP requirement

@@ -120,7 +120,7 @@ When the plan is approved, the handoff message must include:
 Route handoff as follows:
 - ambiguous or blocked by missing intent: hand back to `deep-interview-native`
 - single-owner execution with bounded verification: hand to `ralph-native`
-- clearly parallelizable execution: hand to `team-native` design guidance
+- clearly parallelizable execution: hand to `team-native`
 
 ## Re-entry Rules
 

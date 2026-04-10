@@ -12,6 +12,7 @@ Deliver a small but coherent workflow pack that proves the Codex-native directio
 - `ralplan-native`
 - `deep-interview-native`
 - `ralph-native`
+- `team-native` skill draft
 - `.codex-native` state schema
 - `team-native` architecture and operating model
 
@@ -22,6 +23,7 @@ Deliver a small but coherent workflow pack that proves the Codex-native directio
 - tmux compatibility
 - mailbox protocol compatibility
 - exact feature parity with `oh-my-codex`
+- full `team-native` automation/runtime
 
 ## Success Criteria
 

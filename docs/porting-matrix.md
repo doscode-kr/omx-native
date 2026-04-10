@@ -43,11 +43,12 @@ Ship now:
 - `ralplan-native`
 - `deep-interview-native`
 - `ralph-native`
+- `team-native` skill draft
 - state schema
 - `team-native` design doc
 
 Defer:
-- `team-native` implementation
+- `team-native` automation/runtime
 - `trace-native`
 - `ultraqa-native`
 - the remaining helper skills

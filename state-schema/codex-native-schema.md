@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`.codex-native/` is the canonical runtime artifact root for downstream projects that use `omx-lite`.
+`.codex-native/` is the canonical runtime artifact root for downstream projects that use `omx-native`.
 
 ## Directory Contract
 
@@ -39,6 +39,7 @@ Approved or draft execution plans.
 
 Suggested files:
 - `{slug}.md`
+- `{slug}.draft.md`
 - `adr-{slug}.md`
 
 ### `specs/`
@@ -56,6 +57,8 @@ Independent review or verification outputs.
 Suggested files:
 - `review-{slug}-{timestamp}.md`
 - `verify-{slug}-{timestamp}.md`
+- `architect-{slug}-{timestamp}.md`
+- `critic-{slug}-{timestamp}.md`
 
 ### `artifacts/`
 
