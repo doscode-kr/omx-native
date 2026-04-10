@@ -1,0 +1,11 @@
+{
+  "task": "self-host-bootstrap",
+  "mode": "direct",
+  "status": "completed",
+  "current_phase": "verification_complete",
+  "context_path": ".codex-native/context/self-host-bootstrap-20260411T000000Z.md",
+  "draft_plan_path": null,
+  "approved_plan_path": ".codex-native/plans/self-host-bootstrap.md",
+  "next_action": "use this scaffold as the default entry point for the next repository-maintenance task",
+  "updated_at": "2026-04-11T00:00:00Z"
+}

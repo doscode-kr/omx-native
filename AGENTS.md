@@ -25,6 +25,24 @@ This repository defines reusable Codex-native prompts, skills, and state schemas
 
 Shared workflow logic belongs here. Project-specific constraints belong in the downstream project's `AGENTS.md` or overlay file.
 
+## Self-Hosted Overlay
+
+This repository also acts as a target project for its own workflow.
+
+- Keep live maintenance artifacts under `.codex-native/`.
+- Use `plan` by default for broad repository maintenance.
+- Use `ralplan` for alias policy, state schema, prompt-skill contract, or other workflow-semantics changes.
+- Use `deep-interview` when a new workflow surface or contributor-facing behavior is still ambiguous.
+- Use `ralph` for single-owner execution once acceptance criteria are clear.
+- Treat `team` as experimental and only use it for clearly separable lanes.
+
+## Repo-Specific Risk Areas
+
+- alias-surface consistency across `README.md`, `onboarding.md`, `docs/install.md`, `docs/alias-policy.md`, and `skills/README.md`
+- alignment between `templates/codex-native/` and `state-schema/codex-native-schema.md`
+- prompt/skill routing consistency with `docs/prompt-skill-contract.md`
+- attribution and licensing consistency across `NOTICE.md`, `LICENSE`, and `docs/upstream-delta.md`
+
 ## Editing Standard
 
 - Keep docs and prompts concise and operational.
