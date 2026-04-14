@@ -4,6 +4,8 @@
 
 Define which prompt roles each native skill should use, when they should be invoked, and when escalation to `architect`, `critic`, or `verifier` is mandatory.
 
+Default routing rules live in `docs/auto-routing.md`.
+
 ## Core Rule
 
 Skills own workflow. Prompts own role behavior.

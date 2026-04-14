@@ -22,6 +22,8 @@ Execute an approved task until completion is proven with fresh evidence.
 
 Persist run state under `.codex-native/state/ralph-{slug}.json`.
 
+Follow the shared lifecycle contract in `docs/state-lifecycle.md`.
+
 Example:
 
 ```json
@@ -69,6 +71,19 @@ Default sequence:
 
 Escalate the final gate from `verifier` to `architect` when the change is architectural, security-sensitive, migration-sensitive, or cross-cutting.
 
+## State Write Rules
+
+You MUST:
+- create the state file if missing
+- update it on every phase change
+- refresh `updated_at` on every write
+- preserve plan, evidence, and verification review references once recorded
+
+You MUST NOT:
+- store large logs in JSON
+- claim completion with stale `last_verified_at`
+- skip `updated_at`
+
 ## Workflow
 
 1. Load or create a context snapshot.
@@ -99,11 +114,18 @@ Each lane report must state:
 
 ## Verification Contract
 
+Follow `docs/verification-contract.md` as the shared completion standard.
+
 Before declaring completion:
 - every acceptance criterion must map to evidence
 - verification commands must be freshly executed in the current run
 - failures must be either fixed or listed as explicit blockers
 - a verification artifact must be written under `.codex-native/reviews/`
+
+Verification is INVALID if:
+- it was not executed in the current run
+- logs are missing
+- the evidence is partial but the run is marked complete
 
 Minimum verifier review shape:
 

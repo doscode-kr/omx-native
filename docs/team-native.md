@@ -8,6 +8,18 @@ Reinterpret `team` as Codex-native orchestration built on `spawn_agent` and file
 
 This document is the normative operating contract for the draft `team-native` skill.
 
+## Current Execution Model
+
+`team-native` is MANUAL orchestration for now.
+
+Leader must:
+- assign lanes explicitly
+- track state via files under `.codex-native/state/team/{run-id}/`
+- own merge decisions in the leader context
+- treat helper automation as optional, not assumed
+
+Do not present `team-native` as a push-button runtime.
+
 ## Core Model
 
 - one leader context owns orchestration
@@ -306,3 +318,4 @@ Do not exceed four lanes unless the decomposition is exceptionally clear and own
 - easier to reason about in one thread
 - state is inspectable with normal files
 - delegation stays optional and bounded
+- expectations are explicit: manual-first now, automation later

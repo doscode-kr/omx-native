@@ -59,6 +59,7 @@ Deferred from MVP:
 - full parity for every upstream helper
 
 Public alias surface is documented in [`docs/alias-policy.md`](./docs/alias-policy.md).
+Default routing is documented in [`docs/auto-routing.md`](./docs/auto-routing.md).
 
 ## Porting Strategy
 
@@ -94,6 +95,37 @@ Project-specific rules should stay outside the shared workflow pack.
 
 ## Install And Try
 
+Recommended model:
+
+1. clone `omx-native` once into your home workspace
+2. install searchable alias skills into your home skill directory
+3. bootstrap `.codex-native/` only into the projects that need it
+
+### Home Skill Install
+
+```powershell
+git clone https://github.com/doscode-kr/omx-native.git <clone-path>
+pwsh -File <clone-path>\scripts\install-home-skills.ps1
+```
+
+After installation, restart Codex so `$plan`, `$ralplan`, `$deep-interview`, `$ralph`, and `$team` can be discovered.
+
+If you are already in the repo root:
+
+```powershell
+pwsh -File .\scripts\install-home-skills.ps1
+```
+
+### Project Bootstrap
+
+Then, in each target project:
+
+1. copy [`templates/codex-native`](./templates/codex-native) into the target repository as `.codex-native/`
+2. add a project-specific `AGENTS.md` overlay
+3. tailor runbooks and verification commands to the target stack
+
+### Alternative: Local Plugin Path
+
 Two practical ways to use this in another project:
 
 1. Local plugin path
@@ -104,7 +136,9 @@ Two practical ways to use this in another project:
    - copy the relevant prompt/skill docs or keep this repository checked out nearby as the source of truth
 
 Installation details are documented in [`docs/install.md`](./docs/install.md).
+Release pinning and update policy are documented in [`docs/versioning.md`](./docs/versioning.md).
 For AI-assisted bootstrap in another project, use [`onboarding.md`](./onboarding.md).
+Concrete usage flows live under [`docs/runbooks/`](./docs/runbooks/).
 
 Public-facing names are shorter aliases:
 - `plan`

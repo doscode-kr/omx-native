@@ -29,6 +29,8 @@ Architect and Critic are sequential, never parallel.
 
 Persist resumable state in `.codex-native/state/ralplan-{slug}.json`.
 
+Follow the shared lifecycle contract in `docs/state-lifecycle.md`.
+
 Example:
 
 ```json
@@ -59,6 +61,19 @@ Required order per iteration:
 
 Do not skip `architect`.
 Do not replace `critic` with `architect`.
+
+## State Write Rules
+
+You MUST:
+- create the state file if missing
+- update it on every phase change and iteration change
+- refresh `updated_at` on every write
+- preserve latest architect and critic review paths across iterations
+
+You MUST NOT:
+- store large review text in JSON
+- reset iteration history because the plan changed
+- skip `updated_at`
 
 ## Required Final Sections
 

@@ -84,6 +84,8 @@ Suggested files:
 
 Keep JSON state small and operational.
 
+Lifecycle rules for creation, update, freshness, and resume live in `docs/state-lifecycle.md`.
+
 Recommended fields:
 - `task`
 - `status`
@@ -94,6 +96,12 @@ Recommended fields:
 - `open_risks`
 
 Do not store large transcripts in JSON. Put long narrative artifacts in markdown and reference them by path.
+
+All workflow state writers must:
+- create the state file if missing
+- update it on every phase change
+- refresh `updated_at` on every write
+- preserve history-critical references
 
 ## Workflow-Specific State Recommendations
 

@@ -1,4 +1,5 @@
-.codex-native/
+.codex-native/artifacts/*.log
+.codex-native/artifacts/*.tmp
 Thumbs.db
 .DS_Store
 node_modules/

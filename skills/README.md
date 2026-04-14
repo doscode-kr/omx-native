@@ -15,6 +15,7 @@ Design constraints:
 
 Routing contract:
 - role routing lives in `docs/prompt-skill-contract.md`
+- auto-routing defaults live in `docs/auto-routing.md`
 - skills choose when to call prompts
 - prompts define how the selected role reasons and reports
 
@@ -26,3 +27,8 @@ Public aliases:
 - `team` -> `team-native` (experimental)
 
 Do not advertise aliases for `deepsearch`, `trace`, or `ultraqa` yet.
+
+Shared lifecycle contracts:
+- state creation and updates follow `docs/state-lifecycle.md`
+- execution verification follows `docs/verification-contract.md`
+- concrete usage examples live in `docs/runbooks/`
