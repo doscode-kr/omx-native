@@ -30,11 +30,16 @@ Shared workflow logic belongs here. Project-specific constraints belong in the d
 This repository also acts as a target project for its own workflow.
 
 - Keep live maintenance artifacts under `.codex-native/`.
+- Always decide the correct skill BEFORE executing.
+- Never skip planning for non-trivial tasks.
 - Use `plan` by default for broad repository maintenance.
 - Use `ralplan` for alias policy, state schema, prompt-skill contract, or other workflow-semantics changes.
 - Use `deep-interview` when a new workflow surface or contributor-facing behavior is still ambiguous.
 - Use `ralph` for single-owner execution once acceptance criteria are clear.
 - Treat `team` as experimental and only use it for clearly separable lanes.
+- Follow `docs/auto-routing.md` for the default routing order.
+- Follow `docs/state-lifecycle.md` for JSON creation and update rules.
+- Follow `docs/verification-contract.md` for execution completion evidence.
 
 ## Repo-Specific Risk Areas
 
@@ -49,3 +54,4 @@ This repository also acts as a target project for its own workflow.
 - Prefer explicit artifact paths.
 - Avoid introducing a workflow step that depends on unavailable custom tools.
 - If a skill needs state, describe the file written and the reader of that file.
+- Runbooks under `docs/runbooks/` should show concrete user inputs, routing decisions, and rollback paths.

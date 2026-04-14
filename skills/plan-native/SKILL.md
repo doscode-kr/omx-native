@@ -34,6 +34,8 @@ Turn a request into a grounded plan saved under `.codex-native/plans/`.
 
 Persist small resumable state in `.codex-native/state/plan-{slug}.json`.
 
+Follow the shared lifecycle contract in `docs/state-lifecycle.md`.
+
 Example:
 
 ```json
@@ -59,6 +61,19 @@ Example:
 Use `analyst` before asking the user for clarification if the problem framing is weak.
 Use `critic` only after a concrete plan artifact exists.
 Do not call `executor` from this skill.
+
+## State Write Rules
+
+You MUST:
+- create the state file if missing
+- update it on every phase change
+- refresh `updated_at` on every write
+- preserve approved plan and review references once created
+
+You MUST NOT:
+- store plan body text in JSON
+- erase prior draft or review history during revision
+- skip `updated_at`
 
 ## Workflow
 

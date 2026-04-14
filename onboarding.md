@@ -13,7 +13,11 @@ When bootstrapping a project, use these documents from the `omx-native` reposito
 - `templates/codex-native/`
 - `docs/install.md`
 - `docs/alias-policy.md`
+- `docs/auto-routing.md`
 - `docs/prompt-skill-contract.md`
+- `docs/state-lifecycle.md`
+- `docs/verification-contract.md`
+- `docs/versioning.md`
 - `state-schema/codex-native-schema.md`
 - `skills/plan-native/SKILL.md`
 - `skills/ralplan-native/SKILL.md`
@@ -29,6 +33,8 @@ When bootstrapping a project, use these documents from the `omx-native` reposito
 4. tailor the copied `.codex-native/` example files to the target project's stack, commands, and risk areas
 5. document which `omx-native` workflows should be used by default in this project
 6. keep `team` optional and mark it experimental unless the project clearly benefits from parallel lanes
+7. copy or adapt the relevant `docs/runbooks/` examples into the target project's workflow notes
+8. if the user wants searchable aliases like `$ralph`, install the home skill wrappers from the cloned `omx-native` repo
 
 ## Hard Constraints
 
@@ -36,6 +42,8 @@ When bootstrapping a project, use these documents from the `omx-native` reposito
 - only modify the target project
 - do not advertise unimplemented aliases such as `deepsearch`, `trace`, or `ultraqa`
 - use local file artifacts under the target project's `.codex-native/`
+- keep state JSON small and update it on every workflow phase change
+- keep home-installed aliases and project-local `.codex-native/` responsibilities separate
 
 ## Public Alias Surface
 
@@ -58,6 +66,8 @@ For most projects:
 - use `ralph` for single-owner execution with verification
 - use `team` only when the work decomposes cleanly into 2-4 non-overlapping lanes
 
+The default routing order is documented in `docs/auto-routing.md`.
+
 ## Expected Outputs In The Target Project
 
 At minimum, the target project should end up with:
@@ -65,6 +75,7 @@ At minimum, the target project should end up with:
 - `.codex-native/`
 - target-project `AGENTS.md` overlay updates
 - a short project-specific note explaining when to use `plan`, `ralplan`, `deep-interview`, `ralph`, and `team`
+- adapted runbooks for the project's common task shapes
 
 ## Copy-Paste Prompt
 

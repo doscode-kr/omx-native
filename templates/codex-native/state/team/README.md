@@ -2,6 +2,13 @@
 
 This folder contains example files for a draft `team-native` run.
 
+`team-native` is manual-first for now.
+
+- leader writes the manifest and lane files
+- workers report through lane reports and artifacts
+- verification still follows `docs/verification-contract.md`
+- JSON updates follow `docs/state-lifecycle.md`
+
 Expected runtime layout:
 
 ```text

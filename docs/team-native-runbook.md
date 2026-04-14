@@ -4,6 +4,14 @@
 
 This runbook turns the `team-native` spec into an operator checklist for the current draft workflow.
 
+## Reality Check
+
+`team-native` is manual-first today.
+
+- the leader writes manifests and lane files directly
+- workers are dispatched intentionally, not by hidden runtime automation
+- file state is the coordination layer
+
 ## Start Checklist
 
 1. confirm plan path

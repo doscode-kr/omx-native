@@ -10,6 +10,8 @@ argument-hint: "<approved task or plan path>"
 
 Execute a clearly decomposable approved task through bounded parallel lanes without tmux or a custom runtime.
 
+`team-native` is manual-first for now. The leader owns lane assignment, manifest updates, and merge control.
+
 ## Artifact Contract
 
 - team spec: `docs/team-native.md`
@@ -18,6 +20,8 @@ Execute a clearly decomposable approved task through bounded parallel lanes with
 - lane manifests: `.codex-native/state/team/{run-id}/lanes/{lane-id}.json`
 - lane reports: `.codex-native/state/team/{run-id}/reports/{lane-id}.md`
 - event log: `.codex-native/state/team/{run-id}/events.log`
+
+Follow the shared lifecycle contract in `docs/state-lifecycle.md`.
 
 ## Prompt Routing
 
@@ -28,6 +32,19 @@ Execute a clearly decomposable approved task through bounded parallel lanes with
 - escalate final completion gate to `architect` for high-risk or architecture-sensitive work
 
 Do not let a `team-executor` approve the whole run.
+
+## State Write Rules
+
+You MUST:
+- create the manifest and lane files if missing
+- update manifest or lane state on every phase or status change
+- refresh `updated_at` on every JSON write
+- preserve prior lane reports, events, and verification references
+
+You MUST NOT:
+- store long lane reports in JSON
+- overwrite event history to make the run look linear
+- skip `updated_at`
 
 ## Use When
 
@@ -102,3 +119,9 @@ If you cannot explain the lane split in one sentence per lane, return to `ralpla
 ## Source Of Truth
 
 Use `docs/team-native.md` as the normative lane, merge, and failure contract.
+Use `docs/verification-contract.md` as the shared completion evidence contract.
+
+Verification is INVALID if:
+- it was not executed in the current run
+- logs are missing for executed commands
+- the verifier only saw partial lane evidence while the run is marked complete

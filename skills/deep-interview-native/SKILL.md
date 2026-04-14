@@ -21,6 +21,8 @@ Turn an ambiguous request into a specification that planning or execution can us
 
 Persist resumable state in `.codex-native/state/interview-{slug}.json`.
 
+Follow the shared lifecycle contract in `docs/state-lifecycle.md`.
+
 Example:
 
 ```json
@@ -51,6 +53,19 @@ Example:
 
 Use `researcher` only when the next interview question depends on missing evidence.
 Do not use `architect`, `critic`, or `executor` during normal interview rounds.
+
+## State Write Rules
+
+You MUST:
+- create the state file if missing
+- update it on every phase change
+- refresh `updated_at` on every write
+- preserve transcript and spec references once they are issued
+
+You MUST NOT:
+- store long interview transcripts in JSON
+- overwrite prior rounds or artifact references when scope changes
+- skip `updated_at`
 
 ## Rules
 
